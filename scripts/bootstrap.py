@@ -9,10 +9,12 @@ def run(*args):
 def main():
     sources=json.loads((ROOT/"upstreams.lock.json").read_text())["sources"]
     p=argparse.ArgumentParser()
-    p.add_argument("names",nargs="*",choices=list(sources))
+    p.add_argument("names",nargs="*")
     p.add_argument("--all",action="store_true")
     args=p.parse_args()
     names=list(sources) if args.all else args.names
+    if not names or any(n not in sources for n in names):
+        p.error("select upstream names: "+", ".join(sources))
     for name in names:
         r=sources[name]
         dest=ROOT/"vendor"/name

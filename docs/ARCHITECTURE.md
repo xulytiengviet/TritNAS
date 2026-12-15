@@ -22,3 +22,6 @@ Search uses train split for weights, valid for controller and proxy ranking. Tes
 
 ## Roadmap
 v0.2 structured ABI adapter, real corpus rights gates, independent retraining and test, random-search comparison, multi-seed Pareto; v0.3 native C ABI and target benchmark (ESP32-S3, ARM, WASM, CPU), verified downstream export; v0.4 optional CUDA FlashInfer attention where applicable. Do not label release production until parity and device tests pass.
+
+## Optional bridge and scalar native kernel
+See [INTEROP](INTEROP.md) for TinyKk/ViNano four-component feature verification and TNAS1 C99 matvec. These are distinct from official downstream model formats. The structured records are not yet fed into supernet training.

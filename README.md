@@ -36,3 +36,11 @@ Create private/ first. Use converted JSONL with the CLI. Unsupported characters 
 | upstreams.lock.json | pinned source registry |
 
 See [architecture and limitations](docs/ARCHITECTURE.md). ENAS: [Pham et al., ICML 2018](https://proceedings.mlr.press/v80/pham18a.html); [FlashInfer](https://github.com/flashinfer-ai/flashinfer); [Einsum concept](https://github.com/hyhieu/einsum_prototype). Original CVNSS4.0 authors: Kiều Trường Lâm and Trần Tư Bình; software ecosystem development: Long Ngo. Third-party rights unchanged. No license grant for other repositories or datasets; repository owner should choose a license for original TritNAS code.
+
+## Native reference and structured interoperability
+
+    cmake -S . -B build
+    cmake --build build --config Release
+    ctest --test-dir build -C Release --output-on-failure
+
+The C99 kernel computes packed ternary matvec without full unpacking. Optional TinyKk/ViNano bridge checks real four-component features via both upstream APIs. See [interoperability guide](docs/INTEROP.md). It is not yet the training feature ABI or a device-certified native model runtime.
