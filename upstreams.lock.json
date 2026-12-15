@@ -1,0 +1,62 @@
+{
+  "schema": "tritnas.upstreams.v1",
+  "sources": {
+    "cvnss": {
+      "repo": "xulytiengviet/CVNSS4.0",
+      "sha": "622ef8808f172f91d38c30ea595000c26906188a",
+      "role": "converter",
+      "license": "MIT; original work rights retained"
+    },
+    "base27": {
+      "repo": "xulytiengviet/B27",
+      "sha": "8965d7d287bcd1c4e1613bfc43576e53bed5bedc",
+      "role": "format reference"
+    },
+    "tritcore": {
+      "repo": "xulytiengviet/TritCore",
+      "sha": "ef550b52d9542134415eac8ccf8a7634721f2855",
+      "role": "external runtime",
+      "license": "academic non-commercial"
+    },
+    "tinykk": {
+      "repo": "xulytiengviet/TinyKk",
+      "sha": "0f6b998691527b4c30e11afcdd69ab308190648e",
+      "role": "architecture/data contract"
+    },
+    "vinano": {
+      "repo": "xulytiengviet/vinano",
+      "sha": "e21cab62bd13acd5d6561795c8c8fad6beef3547",
+      "role": "distillation/export contract"
+    },
+    "jepa": {
+      "repo": "xulytiengviet/JEPA",
+      "sha": "b0cd5e371d12c7cabfeca3f9a1dbd920ea8940df",
+      "role": "world model research"
+    },
+    "qjepa": {
+      "repo": "xulytiengviet/QJEPA-Micro",
+      "sha": "7e8e796c765a3fe2e4207bced8e0f66d9cf59429",
+      "role": "micro JEPA"
+    },
+    "jepa_cpp": {
+      "repo": "xulytiengviet/jepa.cpp",
+      "sha": "b44866e0f384b8816156427c8c20aae705574bad",
+      "role": "external vision runtime"
+    },
+    "enas": {
+      "repo": "hyhieu/enas",
+      "sha": "08b2e0494c441ed28a100c2ebf4d2dcbe3fa2bbc",
+      "role": "algorithm reference"
+    },
+    "einsum": {
+      "repo": "hyhieu/einsum_prototype",
+      "sha": "7dad553cb28d48f835b657d08343fee9aa196d50",
+      "role": "concept only; no code copied"
+    },
+    "flashinfer": {
+      "repo": "hyhieu/flashinfer",
+      "sha": "1c8dc36eb95c6b7105bd651f03daf584b495e93d",
+      "role": "plan/run design reference"
+    }
+  }
+}

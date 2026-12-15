@@ -1,0 +1,12 @@
+{"split":"train","context":"bật đèn","target":"đèn sáng"}
+{"split":"train","context":"tắt quạt","target":"quạt dừng"}
+{"split":"train","context":"mở cửa","target":"cửa mở"}
+{"split":"train","context":"đóng rèm","target":"rèm đóng"}
+{"split":"train","context":"tiến lên","target":"robot tiến"}
+{"split":"train","context":"lùi lại","target":"robot lùi"}
+{"split":"valid","context":"bật quạt","target":"quạt chạy"}
+{"split":"valid","context":"tắt đèn","target":"đèn tối"}
+{"split":"valid","context":"rẽ trái","target":"robot sang trái"}
+{"split":"valid","context":"rẽ phải","target":"robot sang phải"}
+{"split":"test","context":"dừng lại","target":"robot đứng yên"}
+{"split":"test","context":"mở rèm","target":"rèm mở"}
